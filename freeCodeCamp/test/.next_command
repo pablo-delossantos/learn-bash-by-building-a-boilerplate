@@ -249,3 +249,5 @@ ls --color=auto
 echo yay!
 echo Yay!
 echo I finished the boilerplate!
+__vsc_prompt_cmd_original
+echo one more thing...
