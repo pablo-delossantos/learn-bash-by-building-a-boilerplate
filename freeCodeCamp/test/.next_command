@@ -239,3 +239,5 @@ rmdir -rf fonts/
 rmdir -r -f fonts/
 rmdir --rf fonts/
 rm --help
+rmdir -r fonts/
+rm -r fonts/
