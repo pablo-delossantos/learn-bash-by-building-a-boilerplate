@@ -86,3 +86,5 @@ cd website/
 ls --color=auto
 echo hello website
 touch index.html
+__vsc_prompt_cmd_original
+touch styles.css
