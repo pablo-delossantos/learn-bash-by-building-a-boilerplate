@@ -235,3 +235,7 @@ touch ./client/assets/fonts/lato-bold.ttf
 touch ./client/assets/fonts/lato-light.ttf
 find ./client/assets/fonts/
 find
+rmdir -rf fonts/
+rmdir -r -f fonts/
+rmdir --rf fonts/
+rm --help
