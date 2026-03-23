@@ -204,3 +204,6 @@ find -name
 find -name images/
 find -name src
 find -name images
+ls --color=auto
+ls --color=auto
+mv header.png client/assets/images/
