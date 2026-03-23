@@ -108,3 +108,5 @@ ls --color=auto -a
 code .gitignore
 code .gitignore
 cd .
+ls --color=auto
+touch background.jpg
