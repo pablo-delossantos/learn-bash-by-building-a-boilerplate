@@ -220,3 +220,4 @@ cd ..
 rmdir images/
 find
 ls --color=auto
+mkdir ./client/assets/icons
