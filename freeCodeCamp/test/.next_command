@@ -97,3 +97,14 @@ ls --color=auto
 ls --color=auto -la
 ls --color=auto --help
 ls --color=auto -a
+cd ..
+ls --color=auto
+cd ..
+ls --color=auto
+cd project/
+ls --color=auto
+cd website/
+ls --color=auto -a
+code .gitignore
+code .gitignore
+cd .
