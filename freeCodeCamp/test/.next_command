@@ -264,3 +264,5 @@ mv website/ website-boilerplate
 ls --color=auto website-boilerplate/
 copy --help
 cp --help
+cp -r website-boilerplate/ toms_website
+cp -r website-boilerplate/ toms-website
